@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Ops",
+  "description": "Intelligent city grid simulator featuring real-time modular vehicle physics, interactive canvas sandbox editors, custom AI traffic controllers, detailed 24h stat telemetry, and an integrated server-side AI Optimization Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
